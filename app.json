@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Elakin",
+    "slug": "elakin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#CFE9F7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nichure.elakin",
+      "buildNumber": "1",
+      "requireFullScreen": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSMicrophoneUsageDescription": "Elakin, okuma alıştırmalarında çocuğunuzun sesli okumasını dinleyip değerlendirmek için mikrofonu kullanır.",
+        "NSSpeechRecognitionUsageDescription": "Elakin, söylenen hece ve kelimeleri cihaz üzerinde doğrulamak için konuşma tanıma özelliğini kullanır."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#CFE9F7",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Elakin, okuma alıştırmalarında çocuğunuzun sesli okumasını dinlemek için mikrofonu kullanır."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Elakin, okuma alıştırmalarında çocuğunuzun sesli okumasını dinlemek için mikrofonu kullanır.",
+          "speechRecognitionPermission": "Elakin, söylenen hece ve kelimeleri cihaz üzerinde doğrulamak için konuşma tanıma özelliğini kullanır."
+        }
+      ]
+    ]
+  }
+}
